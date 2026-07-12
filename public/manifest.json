@@ -1,0 +1,26 @@
+{
+  "short_name": "FutureX",
+  "name": "FutureX Employee Performance",
+  "description": "منصة ذكية ومبتكرة لإدارة وقياس أداء الموظفين لشركة FutureX",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo-maskable.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f8fafc",
+  "theme_color": "#1976d2",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl"
+}
